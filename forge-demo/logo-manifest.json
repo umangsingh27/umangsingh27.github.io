@@ -1,0 +1,627 @@
+{
+  "_generated": {
+    "by": "build/build_logo_manifest.py",
+    "from": "assets/logos/*.svg",
+    "note": "Brand marks, copied to docs/logos/ under normalised names because assets/ is not on the deployed server (netlify.toml publish directory is docs). Never hand-edit; re-export the source and rerun. Brand rules -- minimum size, clear space, prohibitions -- are deliberately absent: they are decisions, not measurements, and are not invented here."
+  },
+  "groundOrder": [
+    "On Forge's own light or dark page, use any variant whose mode matches the page.",
+    "On a photo or a brand-colour fill, use the full-colour variant whose mode matches the area behind it, only if EVERY colour in the mark reaches 3:1 against that area and the area is calm.",
+    "Otherwise use the single-colour variant: near-black (#333333, light mode) on a light area, light grey (#AAAAAA, dark mode) on a dark area, only if it reaches 3:1 and the area is calm.",
+    "Otherwise place the mark in the logo pill."
+  ],
+  "logos": {
+    "combined-default-dark-colour": {
+      "aspect": 5.25,
+      "brand": "Combined",
+      "file": "logos/combined-default-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/Combined_Default_DarkMode.svg",
+      "width": 1050.0
+    },
+    "combined-default-dark-single": {
+      "aspect": 5.2,
+      "brand": "Combined",
+      "file": "logos/combined-default-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "dark",
+      "renamedFromSource": true,
+      "rendition": "single",
+      "source": "assets/logos/Combined_Default_LightMode_SingleClolor-1.svg",
+      "width": 1040.0
+    },
+    "combined-default-light-colour": {
+      "aspect": 5.25,
+      "brand": "Combined",
+      "file": "logos/combined-default-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/Combined_Default_LightMode.svg",
+      "width": 1050.0
+    },
+    "combined-default-light-single": {
+      "aspect": 5.2,
+      "brand": "Combined",
+      "file": "logos/combined-default-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/Combined_Default_LightMode_SingleClolor.svg",
+      "width": 1040.0
+    },
+    "combined-logomark-dark-colour": {
+      "aspect": 2.8,
+      "brand": "Combined",
+      "file": "logos/combined-logomark-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/Combined_LogoMark_DarkMode.svg",
+      "width": 560.0
+    },
+    "combined-logomark-dark-single": {
+      "aspect": 2.8,
+      "brand": "Combined",
+      "file": "logos/combined-logomark-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/Combined_LogoMark_DarkMode_SingleClolor.svg",
+      "width": 560.0
+    },
+    "combined-logomark-light-colour": {
+      "aspect": 2.305,
+      "brand": "Combined",
+      "file": "logos/combined-logomark-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/Combined_LogoMark_LightMode.svg",
+      "width": 461.0
+    },
+    "combined-logomark-light-single": {
+      "aspect": 2.8,
+      "brand": "Combined",
+      "file": "logos/combined-logomark-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/Combined_LogoMark_LightMode_SingleClolor.svg",
+      "width": 560.0
+    },
+    "combined-vertical-dark-colour": {
+      "aspect": 1.6733,
+      "brand": "Combined",
+      "file": "logos/combined-vertical-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 300.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/Combined_Vertical_DarkMode.svg",
+      "width": 502.0
+    },
+    "combined-vertical-dark-single": {
+      "aspect": 1.6933,
+      "brand": "Combined",
+      "file": "logos/combined-vertical-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 300.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/Combined_Vertical_DarkMode_SingleClolor.svg",
+      "width": 508.0
+    },
+    "combined-vertical-light-colour": {
+      "aspect": 1.6733,
+      "brand": "Combined",
+      "file": "logos/combined-vertical-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 300.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/Combined_Vertical_LightMode.svg",
+      "width": 502.0
+    },
+    "combined-vertical-light-single": {
+      "aspect": 1.6933,
+      "brand": "Combined",
+      "file": "logos/combined-vertical-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 300.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/Combined_Vertical_LightMode_SingleClolor.svg",
+      "width": 508.0
+    },
+    "metalcloud-default-dark-colour": {
+      "aspect": 2.0,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-default-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/MetalCloud_Default_DarkMode.svg",
+      "width": 400.0
+    },
+    "metalcloud-default-dark-single": {
+      "aspect": 1.95,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-default-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "dark",
+      "renamedFromSource": true,
+      "rendition": "single",
+      "source": "assets/logos/MetalCloud_Default_LightMode_SingleClolor-1.svg",
+      "width": 390.0
+    },
+    "metalcloud-default-light-colour": {
+      "aspect": 2.0,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-default-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/MetalCloud_Default_LightMode.svg",
+      "width": 400.0
+    },
+    "metalcloud-default-light-single": {
+      "aspect": 1.95,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-default-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/MetalCloud_Default_LightMode_SingleClolor.svg",
+      "width": 390.0
+    },
+    "metalcloud-logomark-dark-colour": {
+      "aspect": 1.0,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-logomark-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/MetalCloud_LogoMark_DarkMode.svg",
+      "width": 200.0
+    },
+    "metalcloud-logomark-dark-single": {
+      "aspect": 1.0,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-logomark-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/MetalCloud_LogoMark_DarkMode_SingleClolor.svg",
+      "width": 200.0
+    },
+    "metalcloud-logomark-light-colour": {
+      "aspect": 1.0,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-logomark-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/MetalCloud_LogoMark_LightMode.svg",
+      "width": 200.0
+    },
+    "metalcloud-logomark-light-single": {
+      "aspect": 1.0,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-logomark-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/MetalCloud_LogoMark_LightMode_SingleClolor.svg",
+      "width": 200.0
+    },
+    "metalcloud-vertical-dark-colour": {
+      "aspect": 0.58,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-vertical-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 300.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/MetalCloud_Vertical_DarkMode.svg",
+      "width": 174.0
+    },
+    "metalcloud-vertical-dark-single": {
+      "aspect": 0.6,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-vertical-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 300.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/MetalCloud_Vertical_DarkMode_SingleClolor.svg",
+      "width": 180.0
+    },
+    "metalcloud-vertical-light-colour": {
+      "aspect": 0.58,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-vertical-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 300.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/MetalCloud_Vertical_LightMode.svg",
+      "width": 174.0
+    },
+    "metalcloud-vertical-light-single": {
+      "aspect": 0.6,
+      "brand": "MetalCloud",
+      "file": "logos/metalcloud-vertical-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 300.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/MetalCloud_Vertical_LightMode_SingleClolor.svg",
+      "width": 180.0
+    },
+    "nowpurchase-default-dark-colour": {
+      "aspect": 3.0625,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-default-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 160.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/NowPurchase_Default_DarkMode.svg",
+      "width": 490.0
+    },
+    "nowpurchase-default-dark-single": {
+      "aspect": 3.0625,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-default-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 160.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "dark",
+      "renamedFromSource": true,
+      "rendition": "single",
+      "source": "assets/logos/NowPurchase_Default_LightMode_SingleClolor-1.svg",
+      "width": 490.0
+    },
+    "nowpurchase-default-light-colour": {
+      "aspect": 3.0625,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-default-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 160.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/NowPurchase_Default_LightMode.svg",
+      "width": 490.0
+    },
+    "nowpurchase-default-light-single": {
+      "aspect": 3.0625,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-default-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 160.0,
+      "lockup": "Default",
+      "lockupLabel": "Horizontal",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/NowPurchase_Default_LightMode_SingleClolor.svg",
+      "width": 490.0
+    },
+    "nowpurchase-logomark-dark-colour": {
+      "aspect": 1.0,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-logomark-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/NowPurchase_LogoMark_DarkMode.svg",
+      "width": 200.0
+    },
+    "nowpurchase-logomark-dark-single": {
+      "aspect": 1.0,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-logomark-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/NowPurchase_LogoMark_DarkMode_SingleClolor.svg",
+      "width": 200.0
+    },
+    "nowpurchase-logomark-light-colour": {
+      "aspect": 1.0,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-logomark-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/NowPurchase_LogoMark_LightMode.svg",
+      "width": 200.0
+    },
+    "nowpurchase-logomark-light-single": {
+      "aspect": 1.0,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-logomark-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 200.0,
+      "lockup": "LogoMark",
+      "lockupLabel": "Symbol only",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/NowPurchase_LogoMark_LightMode_SingleClolor.svg",
+      "width": 200.0
+    },
+    "nowpurchase-vertical-dark-colour": {
+      "aspect": 0.6462,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-vertical-dark-colour.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 260.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/NowPurchase_Vertical_DarkMode.svg",
+      "width": 168.0
+    },
+    "nowpurchase-vertical-dark-single": {
+      "aspect": 0.6462,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-vertical-dark-single.svg",
+      "ground": [
+        "dark surface",
+        "photo or brand colour: dark area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 260.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "dark",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/NowPurchase_Vertical_DarkMode_SingleClolor.svg",
+      "width": 168.0
+    },
+    "nowpurchase-vertical-light-colour": {
+      "aspect": 0.6462,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-vertical-light-colour.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, every colour in the mark at least 3:1, calm area"
+      ],
+      "height": 260.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "colour",
+      "source": "assets/logos/NowPurchase_Vertical_LightMode.svg",
+      "width": 168.0
+    },
+    "nowpurchase-vertical-light-single": {
+      "aspect": 0.6462,
+      "brand": "NowPurchase",
+      "file": "logos/nowpurchase-vertical-light-single.svg",
+      "ground": [
+        "light surface",
+        "photo or brand colour: light area, at least 3:1, calm area (fallback when full colour fails)"
+      ],
+      "height": 260.0,
+      "lockup": "Vertical",
+      "lockupLabel": "Stacked",
+      "mode": "light",
+      "renamedFromSource": false,
+      "rendition": "single",
+      "source": "assets/logos/NowPurchase_Vertical_LightMode_SingleClolor.svg",
+      "width": 168.0
+    }
+  }
+}

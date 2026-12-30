@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found, Umang Singh</title>
+    <meta name="description" content="Senior Product Designer for complex B2B software" />
+    <meta name="theme-color" content="#ffffff" />
+    
+    <link rel="preload" href="/fonts/urbanist.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/oxanium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://umangsingh27.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Page not found, Umang Singh" />
+    <meta property="og:description" content="Senior Product Designer for complex B2B software" />
+    <meta property="og:url" content="https://umangsingh27.github.io/" />
+    <meta property="og:image" content="https://umangsingh27.github.io/share/home.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+    <script>
+      // A tile grows into its page, and shrinks back when you return. Only that one tile is named, so there is little to copy.
+      (() => {
+        const key = (u) => (u ? new URL(u).pathname.split('/').filter(Boolean).pop() || 'home' : '')
+        let named = []
+        const name = (el, n) => { if (el) { el.style.viewTransitionName = n; named.push(el) } }
+        const mark = (k) => {
+          named.forEach((el) => { el.style.viewTransitionName = '' }); named = []
+          const tile = k && document.querySelector(`[data-to="${k}"]`)
+          if (!tile) return
+          document.querySelectorAll('.hero-stage, .case-head h1, .case-name').forEach((el) => name(el, 'none'))
+          name(tile, 'pic'); name(tile.querySelector('[data-part="title"]'), 'title'); name(tile.querySelector('[data-part="name"]'), 'name')
+        }
+        addEventListener('pageswap', (e) => { if (e.viewTransition) mark(key(e.activation?.entry?.url)) })
+        addEventListener('pagereveal', (e) => { if (e.viewTransition) mark(key(window.navigation?.activation?.from?.url)) })
+      })()
+    </script>
+    <script type="module" crossorigin src="/assets/index-lH8xEtKa.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DVXOH05s.css">
+  </head>
+  <body>
+    <div id="root"><header class="site-head"><a class="skip" href="#main">Skip to content</a><div class="bar glass"><a class="site-name" href="/">Umang Singh</a><nav aria-label="Main"><span class="bar-pill" aria-hidden="true"></span><a href="/#work">Work</a><a href="/about/">About</a><a href="/resume/">Resume</a></nav></div></header><main id="main" class="case"><header class="case-head solo"><h1>This page isn’t here</h1><p class="stand">The link may be old. All my work is on the <a href="/">home page</a>.</p></header></main><footer class="site-foot night"><p class="foot-line">Working on something complicated?</p><p class="foot-links"><a class="go" href="mailto:mail2umangsingh@gmail.com">mail2umangsingh@gmail.com</a><a class="quiet" href="https://www.linkedin.com/in/umangsingh123/" target="_blank" rel="noopener">LinkedIn<span class="sr"> (opens in a new tab)</span></a><a class="quiet" href="/resume/">Resume</a></p></footer></div>
+  </body>
+</html>
